@@ -21,8 +21,8 @@ const PROVIDER_MODELS: Record<string, Model[]> = {
     { id: 'claude-opus-4-6', displayName: 'Opus 4.6' },
   ],
   google: [
-    { id: 'gemini-3-flash-preview', displayName: 'Gemini 3 Flash' },
-    { id: 'gemini-3.1-pro-preview', displayName: 'Gemini 3.1 Pro' },
+    { id: 'gemini-2.0-flash', displayName: 'Gemini 2.0 Flash' },
+    { id: 'gemini-1.5-pro', displayName: 'Gemini 1.5 Pro' },
   ],
   xai: [
     { id: 'grok-4-0709', displayName: 'Grok 4' },

@@ -15,8 +15,8 @@ import { logger } from '@/utils';
 import { classifyError, isNonRetryableError } from '@/utils/errors';
 import { resolveProvider, getProviderById } from '@/providers';
 
-export const DEFAULT_PROVIDER = 'openai';
-export const DEFAULT_MODEL = 'gpt-5.4';
+export const DEFAULT_PROVIDER = 'google';
+export const DEFAULT_MODEL = 'gemini-2.0-flash';
 
 /**
  * Gets the fast model variant for the given provider.
@@ -77,6 +77,7 @@ const MODEL_FACTORIES: Record<string, ModelFactory> = {
       model: name,
       ...opts,
       apiKey: getApiKey('GOOGLE_API_KEY'),
+      toolCallingMode: 'auto',
     }),
   xai: (name, opts) =>
     new ChatOpenAI({
